@@ -1,0 +1,218 @@
+{
+  "name": "ideabookmarks",
+  "displayName": "Idea Bookmarks",
+  "description": "Bookmarks with numeric labels like in IntelliJ IDEA",
+  "version": "0.0.1",
+  "repository": "https://github.com/anakorjakov/IdeaBookmarks",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ideabookmarks.toggleBookmark0",
+        "title": "Toggle Bookmark 0"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark1",
+        "title": "Toggle Bookmark 1"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark2",
+        "title": "Toggle Bookmark 2"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark3",
+        "title": "Toggle Bookmark 3"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark4",
+        "title": "Toggle Bookmark 4"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark5",
+        "title": "Toggle Bookmark 5"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark6",
+        "title": "Toggle Bookmark 6"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark7",
+        "title": "Toggle Bookmark 7"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark8",
+        "title": "Toggle Bookmark 8"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark9",
+        "title": "Toggle Bookmark 9"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark0",
+        "title": "Go to Bookmark 0"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark1",
+        "title": "Go to Bookmark 1"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark2",
+        "title": "Go to Bookmark 2"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark3",
+        "title": "Go to Bookmark 3"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark4",
+        "title": "Go to Bookmark 4"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark5",
+        "title": "Go to Bookmark 5"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark6",
+        "title": "Go to Bookmark 6"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark7",
+        "title": "Go to Bookmark 7"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark8",
+        "title": "Go to Bookmark 8"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark9",
+        "title": "Go to Bookmark 9"
+      },
+      {
+        "command": "ideabookmarks.listAllBookmarks",
+        "title": "List All Bookmarks"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "ideabookmarks.toggleBookmark0",
+        "key": "ctrl+shift+0",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark1",
+        "key": "ctrl+shift+1",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark2",
+        "key": "ctrl+shift+2",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark3",
+        "key": "ctrl+shift+3",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark4",
+        "key": "ctrl+shift+4",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark5",
+        "key": "ctrl+shift+5",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark6",
+        "key": "ctrl+shift+6",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark7",
+        "key": "ctrl+shift+7",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark8",
+        "key": "ctrl+shift+8",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.toggleBookmark9",
+        "key": "ctrl+shift+9",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark0",
+        "key": "ctrl+0",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark1",
+        "key": "ctrl+1",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark2",
+        "key": "ctrl+2",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark3",
+        "key": "ctrl+3",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark4",
+        "key": "ctrl+4",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark5",
+        "key": "ctrl+5",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark6",
+        "key": "ctrl+6",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark7",
+        "key": "ctrl+7",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark8",
+        "key": "ctrl+8",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ideabookmarks.goToBookmark9",
+        "key": "ctrl+9",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "yarn compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.74.0",
+    "typescript": "^4.9.4"
+  },
+  "packageManager": "yarn@4.9.4+sha512.7b1cb0b62abba6a537b3a2ce00811a843bea02bcf53138581a6ae5b1bf563f734872bd47de49ce32a9ca9dcaff995aa789577ffb16811da7c603dcf69e73750b"
+}
