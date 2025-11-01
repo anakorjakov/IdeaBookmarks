@@ -1,9 +1,11 @@
 {
   "name": "ideabookmarks",
+  "publisher": "AlexN",
   "displayName": "Idea Bookmarks",
   "description": "Bookmarks with numeric labels like in IntelliJ IDEA",
   "version": "0.0.1",
   "repository": "https://github.com/anakorjakov/IdeaBookmarks",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.74.0"
   },
